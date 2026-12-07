@@ -1,1 +1,11 @@
-# resumes
+# Resumes
+
+Tailored resumes for **Sangam Suman** and **Tanisha Gupta**.
+
+## Capgemini – Associate Developer
+
+| Role | Sangam Suman | Tanisha Gupta |
+|---|---|---|
+| Avaloq Developer | [PDF](capgemini/sangam-suman/Sangam_Suman_Capgemini_Avaloq_Resume.pdf) | [PDF](capgemini/tanisha-gupta/Tanisha_Gupta_Capgemini_Avaloq_Resume.pdf) |
+| Power Apps Developer | [PDF](capgemini/sangam-suman/Sangam_Suman_Capgemini_PowerApps_Resume.pdf) | [PDF](capgemini/tanisha-gupta/Tanisha_Gupta_Capgemini_PowerApps_Resume.pdf) |
+| AI/ML Developer Engineer | [PDF](capgemini/sangam-suman/Sangam_Suman_Capgemini_AIML_Resume.pdf) | [PDF](capgemini/tanisha-gupta/Tanisha_Gupta_Capgemini_AIML_Resume.pdf) |

@@ -2,6 +2,12 @@
 
 Tailored resumes for **Sangam Suman** and **Tanisha Gupta**.
 
+## Common (general-purpose)
+
+| Sangam Suman | Tanisha Gupta |
+|---|---|
+| [PDF](common/Sangam_Suman_Resume.pdf) | [PDF](common/Tanisha_Gupta_Resume.pdf) |
+
 ## Capgemini – Associate Developer
 
 | Role | Sangam Suman | Tanisha Gupta |
